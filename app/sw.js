@@ -1,11 +1,11 @@
 /* 戏中人 HR 原型 PWA Service Worker（仅在 http/https 下由 index.html 注册，file:// 双击模式自动跳过）
  * 缓存版本号与预缓存清单由 scripts/hr/export-hr.mjs 在构建时自动注入，确保 JS bundle、插画、PWA 图标与字体样式表全部离线可用。 */
-const CACHE = 'otherline-xizhongren-hr-361ce44a79';
+const CACHE = 'otherline-xizhongren-hr-3a78b8cb76';
 const CORE = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./_expo/static/js/web/index-9909ed19844b463136b97b470bf33b5c.js",
+  "./_expo/static/js/web/index-79910441b4734f4688bf41e84debdd0a.js",
   "./art/badge-v1.jpg",
   "./art/char-gubei.jpg",
   "./art/char-linche.jpg",
